@@ -6,7 +6,7 @@ and merges into existing per-company JSON files.
 
 Runs AFTER the DART pipeline (scripts/fetch_kr_data_dart.py).
 
-API: https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService
+API: https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2
 - Single endpoint for KOSPI + KOSDAQ (all stocks in one call)
 - Daily traffic limit: 10,000 calls/day
 - Typical usage: ~55 calls for full historical + latest
@@ -34,7 +34,7 @@ import requests
 
 SERVICE_KEY = '2a327102611efa5643bdb9b496315271f3b9cb144d8add5968d415a433c7261d'
 
-API_URL = 'https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo'
+API_URL = 'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2'
 
 RATE_LIMIT_DELAY = 0.3  # seconds between API calls (30 tps limit)
 MAX_RETRIES = 3

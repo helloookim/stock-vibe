@@ -140,7 +140,7 @@ and PBR (Price-to-Book) into existing per-company JSON files.
 
 - **API:** [data.go.kr](https://www.data.go.kr/data/15094808/openapi.do)
   (금융위원회 주식시세정보 — Korea Financial Services Commission)
-- **Endpoint:** `GetStockSecuritiesInfoService/getStockPriceInfo`
+- **Endpoint:** `GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2` (v1 `service/GetStockSecuritiesInfoService` retired Dec 2026)
 - **Rate limit:** 10,000 calls/day, 30 TPS
 - **Coverage:** KOSPI + KOSDAQ, all stocks in one call per date
 - **Historical data:** Only available from **2020 onwards**. Pre-2020 dates return no data.

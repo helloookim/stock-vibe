@@ -25,7 +25,7 @@ import requests
 # ─── Config ───────────────────────────────────────────────────────────────────
 
 SERVICE_KEY = '2a327102611efa5643bdb9b496315271f3b9cb144d8add5968d415a433c7261d'
-API_URL = 'https://apis.data.go.kr/1160100/service/GetStockSecuritiesInfoService/getStockPriceInfo'
+API_URL = 'https://apis.data.go.kr/1160100/GetStockSecuritiesInfoService_V2/getStockPriceInfo_V2'
 
 RATE_LIMIT_DELAY = 0.35  # seconds between API calls
 MAX_RETRIES = 3
